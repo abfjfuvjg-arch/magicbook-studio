@@ -1,0 +1,17 @@
+{
+  "name": "magicbook-studio",
+  "version": "1.0.0",
+  "description": "MagicBook AI - منصة إنشاء الكتب والقصص والرسومات وملفات PDF بالذكاء الاصطناعي",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "dotenv": "^16.4.7",
+    "pdfkit": "^0.15.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
